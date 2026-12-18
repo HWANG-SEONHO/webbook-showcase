@@ -8,7 +8,7 @@
 
 ## 공개 범위
 
-**웹북 본체와 코드는 비공개입니다.** 이 저장소에는 "이런 것을 만들고 있다"를 보여 주는 소개 글과 화면 사진만 있고, 견본 코드와 파일은 받을 수 없습니다. 사진은 견본의 대표 화면입니다.
+**웹북 본체와 코드는 비공개입니다.** 이 저장소에는 "이런 것을 만들고 있다"를 보여 주는 소개 글과 화면 사진만 있고, 견본 코드와 파일은 받을 수 없습니다. 사진은 검수 때 찍은 화면입니다.
 
 ## 웹북이란
 
@@ -34,57 +34,21 @@
 - 원본이 있는 견본은 원본을 먼저 만들고 그 위에서 고칩니다.
 - 합격선에 못 미치면 고치거나 버립니다. 개수를 채우려고 남기지 않습니다.
 
-## 견본 둘러보기
+## 견본 검수 사진
 
-화면 견본 일부입니다.
+견본을 만들 때마다 화면을 직접 찍어 보고 합격과 폐기를 가립니다. 아래는 검수 때 찍은 사진을 이름과 함께 묶은 것입니다. (움직임 견본, 1920 폭)
 
-### 공방 소개 (도자기 스튜디오)
-![공방 소개 (도자기 스튜디오)](screenshots/01-stitch-ledger.jpg)
+![검수 사진 1](screenshots/검수사진_01.jpg)
 
-### 밤 카페 바
-![밤 카페 바](screenshots/02-nuare-night-bar.jpg)
+![검수 사진 2](screenshots/검수사진_02.jpg)
 
-### 생활 소품 브랜드
-![생활 소품 브랜드](screenshots/03-nohda-living.jpg)
+![검수 사진 3](screenshots/검수사진_03.jpg)
 
-### 의류 에디토리얼
-![의류 에디토리얼](screenshots/04-unfinished-dispatch.jpg)
+![검수 사진 4](screenshots/검수사진_04.jpg)
 
-### 수영장 광고 목업
-![수영장 광고 목업](screenshots/05-dip-doze.jpg)
+![검수 사진 5](screenshots/검수사진_05.jpg)
 
-### 와인 셀러 관리 화면
-![와인 셀러 관리 화면](screenshots/06-nocturne-cellar.jpg)
-
-### 음악 서비스 AI 화면
-![음악 서비스 AI 화면](screenshots/07-off-script.jpg)
-
-### 회원 전용 초대 로그인
-![회원 전용 초대 로그인](screenshots/08-shale-invitation.jpg)
-
-### 게시판 (에세이)
-![게시판 (에세이)](screenshots/09-tidal-notes.jpg)
-
-### 기업 투자자 자료실
-![기업 투자자 자료실](screenshots/10-saerim-ir.jpg)
-
-### 1:1 대화 화면
-![1:1 대화 화면](screenshots/11-velvet-correspondence.jpg)
-
-### 의류 주문 화면
-![의류 주문 화면](screenshots/12-rawcut-order.jpg)
-
-### 화장품 상품 상세
-![화장품 상품 상세](screenshots/13-mori-serum.jpg)
-
-### 꽃 기록 대시보드
-![꽃 기록 대시보드](screenshots/14-petal-ledger.jpg)
-
-### 공부 리듬 대시보드
-![공부 리듬 대시보드](screenshots/15-study-pulse.jpg)
-
-### 식품 장보기 검색
-![식품 장보기 검색](screenshots/16-seasonal-market.jpg)
+![검수 사진 6](screenshots/검수사진_06.jpg)
 
 ## 기술
 
